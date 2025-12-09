@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills & Projects</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff; /* page background */
+        }
+
+        /* NAVBAR */
+        div.navbar {
+            background: linear-gradient(to right, #16003b, #3186da);
+            color: white;
+            padding: 20px;       
+            overflow: hidden;     
+        }
+
+        /* Portfolio text */
+        div.navbar h2 {
+            float: left;
+            font-size: 32px;     
+            margin: 0;
+        }
+
+        /* MENU LIST */
+        div.navbar ul {
+            float: right;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* MENU ITEMS AS BOXES */
+        div.navbar ul li {
+            display: inline-block;
+            margin-left: 20px;
+        }
+
+        div.navbar ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 20px;       
+            padding: 10px 20px;      
+            border-radius: 5px;      
+            transition: 0.3s;        
+        }
+
+        /* HOVER EFFECT */
+        div.navbar ul li a:hover {
+            background: #ffffff;   
+            color: #003366;        
+            transform: scale(1.1); 
+        }
+
+        /* SKILLS/PROJECTS SECTION */ 
+        ul.skills {
+            display: flex;               
+            justify-content: center;     
+            padding: 50px;
+            list-style: none;            
+            margin: 0;
+        }
+
+        ul.skills li {
+            width: 250px;                
+            height: 150px;               
+            margin: 0 15px;              
+            background-color: #fff;      
+            border: 2px solid #003366;  
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+        }
+
+        ul.skills li h3 {
+            margin-top: 0;
+            color: #003366;
+        }
+
+        ul.skills li p {
+            font-size: 16px;
+            color: #333;
+        }
+
+        /* PAGE HEADING */
+        h2.page-title {
+            text-align: center;
+            color: #003366;
+            margin-top: 50px;
+            font-size: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <div class="navbar">
+        <h2>PARTHIVI'S PORTFOLIO</h2>
+        <ul>
+            <li><a href="home.html"><strong>Home</strong></a></li>
+            <li><a href="about.html"><strong>About</strong></a></li>
+            <li><a href="skills.html"><strong>Skills</strong></a></li>
+            <li><a href="contact.html"><strong>Contact</strong></a></li>
+        </ul>
+    </div>
+
+    <!-- PAGE HEADING -->
+    <h2 style="text-align:center; color:#003366; margin-top:50px ;font-size: 70px;"><b>✨Skills & Projects✨</b></h2>
+
+    <!-- SKILLS/PROJECTS CARDS -->
+    <ul class="skills">
+        <li>
+            <h3><b>Web Development</b></h3>
+            <p>Created websites using HTML, CSS, and basic JavaScript for projects.</p>
+        </li>
+        <li>
+            <h3><b>Robotics Project</b></h3>
+            <p>Designed a small robot using Arduino and sensors for automation tasks.</p>
+        </li>
+        <li>
+            <h3><b>Creative Design</b></h3>
+            <p>Developed posters, banners, and graphics using creative design tools.</p>
+        </li>
+    </ul>
+
+</body>
+</html>
